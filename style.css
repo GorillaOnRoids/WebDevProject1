@@ -6,4 +6,20 @@ justify-content: space-between; align-items: center; }
 .completed { text-decoration: line-through; color: gray; }
 form { margin-top: 20px; }
 input[type="text"] { padding: 10px; width: 70%; }
-button { padding: 10px; width: 20%; }
+button { padding: 10px; width: 20%; cursor: pointer; }
+
+/* New Styles */
+.extras {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+#counter-display {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+#counter-button {
+    width: auto; 
+    padding: 5px 15px;
+}
